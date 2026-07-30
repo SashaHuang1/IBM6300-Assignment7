@@ -1,0 +1,71 @@
+---
+title: "Assignment 7: GA4 Setup and Shopify Integration"
+author: "Yushan Huang"
+date: "July 30, 2026"
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+# Assignment 7: GA4 Setup and Shopify Integration
+
+## Introduction
+
+This report documents the process of creating a Google Analytics 4 (GA4) property and connecting it to my Shopify practice store, **CPP Fresh Farm Store**. The report includes evidence of the GA4 setup, Shopify integration, analytics verification, technical issues encountered, and a reflection on how analytics can support an e-commerce business.
+
+---
+
+# 1. GA4 Property / Web Stream Evidence
+
+I created a new Google Analytics 4 (GA4) property for **CPP Fresh Farm Store** and created a web data stream. The web stream generated a unique Measurement ID that will be used to collect website data from my Shopify store.
+
+![](ga4-webstream.png){width=90%}
+
+The screenshot above shows the GA4 web stream and Measurement ID.
+
+---
+
+# 2. Shopify Connection Evidence
+
+I connected my Shopify practice store to Google Analytics using Shopify's **Google & YouTube** app. After correcting the connection, the Google Analytics service became active for the CPP Fresh Farm Store.
+
+![](shopify-ga4.png){width=90%}
+
+The screenshot above shows the successful connection between Shopify and Google Analytics.
+
+---
+
+# 3. Analytics Evidence
+
+After connecting the GA4 property, I checked the **Realtime Overview** report in Google Analytics to verify data collection.
+
+![](realtime.png){width=90%}
+
+At the time this report was prepared, the Realtime report showed no active users because the GA4 property had only recently been connected. Google Analytics may require additional time before visitor activity appears in reports.
+
+---
+
+# 4. Technical Issue Documentation
+
+During the setup process, Shopify was initially connected to an older Google Analytics property named **"instagram."** After reviewing the Google & YouTube app settings, I disconnected the previous property and connected the correct GA4 property for **CPP Fresh Farm Store**.
+
+The connection was completed successfully. Since the setup had just been completed, realtime visitor data had not yet appeared in Google Analytics.
+
+---
+
+# 5. CPP Farm Store Analytics Reflection
+
+Google Analytics 4 can help CPP Fresh Farm Store understand customer behavior by tracking website traffic, user engagement, product views, and shopping activities. The business can identify where visitors come from, determine which products receive the most attention, monitor shopping behavior, and evaluate the effectiveness of marketing campaigns. Combined with Shopify Analytics, these insights can help improve customer experience and support data-driven business decisions.
+
+---
+
+# Appendix
+
+## GitHub Repository
+
+https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+
+## Published Website
+
+https://YOUR-GITHUB-PAGES-URL
